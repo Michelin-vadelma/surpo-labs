@@ -3,5 +3,6 @@ package main
 import "fmt"
 
 func main() {
-	fmt.Println("Здравствуйте, Михаил!")
+	name := "Михаил"
+	fmt.Print("Здравствуйте, ", name, "!")
 }
