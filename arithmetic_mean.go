@@ -1,0 +1,5 @@
+package main
+
+func arithmeticMean(a, b int) float64 {
+	return (float64(a) + float64(b)) / 2
+}
