@@ -10,7 +10,12 @@ func subtract(a, b int) int {
 	return a - b
 }
 
+func multiply(a, b int) int {
+	return a * b
+}
+
 func main() {
 	fmt.Println("Результат сложения:", add(5, 3))
 	fmt.Println("Результат вычитания:", subtract(5, 3))
+	fmt.Println("Результат умножения:", multiply(5, 3))
 }
